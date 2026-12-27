@@ -1,0 +1,5 @@
+__pycache__/
+cw/
+cw_data/
+*_runs/
+log.txt
